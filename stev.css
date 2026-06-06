@@ -1,0 +1,133 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+header{
+    background-color: rgb(136, 120, 120);
+}
+
+.mere{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 30px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.navigation h1{
+    color: rgba(0, 162, 255, 0.973);
+    font-size: 2rem;
+    font-family: initial;
+}
+
+.navigation .accent{
+    color: rgb(3, 59, 92);
+    font-size: 3rem;
+    font-family: initial;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.btn1{
+    background-color: transparent;
+    text-decoration: none;
+    color: black;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn1:hover {
+    background-color: rgb(99, 86, 86);
+    transform: translateY(-2px);
+}
+
+main{
+    padding: 16px;
+    background-image: linear-gradient(to right, rgba(10, 131, 111, 0.849), rgb(16, 132, 161), rgb(2, 26, 32) );
+}
+
+.hero h1{
+    font-size: 2.5rem;
+    height: 90px;
+    color: rgb(2, 26, 41);
+    text-shadow: 5px 5px 6px rgb(0, 26, 41);
+    text-align: center;
+}
+
+.cart{
+    height: 300px;
+    width: 300px;
+    background-image: url(image/loic.jpg);
+    background-size: 100%;
+    color: white;
+    transition: all .8s;
+    margin: 35px;
+    box-shadow: 0 70px 63px -63px black;
+}
+
+.mere1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+.bloc1{
+    padding: 5px;
+    height: 230px;
+    width: 500px;
+    color: rgb(207, 200, 200);
+    transition: all .8s;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: transparent;
+    box-shadow: 0 70px 63px -63px black;
+}
+
+.cart h2{
+    margin: 20px;
+    letter-spacing: 2px;
+    opacity: 0;
+    transition: all 1s;
+}
+
+.cart:hover h2{
+    opacity: 1;
+}
+
+.bloc2{
+    padding: 5px;
+    height: 230px;
+    width: 500px;
+    color: rgb(207, 200, 200);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: transparent;
+    box-shadow: 0 70px 63px -63px black;
+}
+
+.mere2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}

@@ -1,0 +1,57 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:dimgrey;
+}
+
+header{
+    background-color: rgb(158, 157, 157);
+    margin: 0 auto;
+    padding: 25px;
+    display: flex;
+    color: rgb(0, 83, 131);
+    justify-content: center;
+    text-align: center;
+}
+
+main{
+    padding: 35px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    flex-wrap: wrap;
+}
+
+.carte{
+    width: 300px;
+    height: 379px;
+    color: rgba(2, 84, 131, 0.514);
+    padding: 12px;
+    border-radius: 10px;
+    background: rgba(212, 207, 207, 0.438);
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 60px;
+    transition: all 0.5s;
+}
+
+.carte:hover{
+    color: rgb(2, 84, 131);
+    background: rgba(212, 207, 207, 0.904);
+    box-shadow: 4px 4px 3px 0px rgb(124, 165, 241),
+    8px 8px 3px 0px rgb(121, 161, 236),
+    12px 12px 1px 0px rgb(90, 143, 241);
+    transform: translate(-10px);
+}
+
+.carte h2,p,strong{
+    color: rgba(2, 84, 131, 0.514);
+    letter-spacing: 1px;
+    transition: all 0.5s;
+}
+
+.carte:hover h2,p,strong{
+    color: rgb(2, 84, 131)
+}
