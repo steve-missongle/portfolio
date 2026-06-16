@@ -74,9 +74,9 @@ main{
 .cart{
     height: 300px;
     width: 300px;
-    background-image: url(image/loic.jpg);
+    background-image: url(image/loic.jpeg);
     background-size: 100%;
-    color: white;
+    color: rgb(0, 0, 0);
     transition: all .8s;
     margin: 35px;
     box-shadow: 0 70px 63px -63px black;
